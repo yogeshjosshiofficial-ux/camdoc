@@ -1,0 +1,7 @@
+{
+  "name": "LensScan AI",
+  "description": "A professional document scanner with AI-powered OCR, perspective correction, and PDF export.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
